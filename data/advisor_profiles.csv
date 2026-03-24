@@ -1,0 +1,11 @@
+advisor_id,firm_name,aum,performance_score,risk_rating,date_updated
+ADV001,Alpha Capital Management,45000000,0.85,Medium,2024-01-15
+ADV002,Beta Investment Group,78000000,0.92,High,2024-01-15
+ADV003,Gamma Wealth Advisors,32000000,0.73,Low,2024-01-15
+ADV004,Delta Financial Partners,156000000,0.88,Medium,2024-01-15
+ADV005,Epsilon Asset Management,89000000,0.79,High,2024-01-15
+ADV001,Alpha Capital Management,47000000,0.87,Medium,2024-02-15
+ADV002,Beta Investment Group,82000000,0.94,High,2024-02-15
+ADV003,Gamma Wealth Advisors,33500000,0.75,Low,2024-02-15
+ADV004,Delta Financial Partners,162000000,0.91,Medium,2024-02-15
+ADV005,Epsilon Asset Management,91000000,0.82,High,2024-02-15

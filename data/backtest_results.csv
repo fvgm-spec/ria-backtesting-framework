@@ -1,0 +1,6 @@
+strategy_name,run_date,total_return,sharpe_ratio,max_drawdown,final_value,num_trades
+advisor_ADV001,2024-01-15 10:30:00,0.0847,1.23,-0.0456,108470,23
+advisor_ADV002,2024-01-15 10:35:00,0.1234,1.67,-0.0234,112340,31
+advisor_ADV003,2024-01-15 10:40:00,0.0623,0.89,-0.0189,106230,18
+momentum_strategy,2024-01-15 11:00:00,0.0956,1.45,-0.0378,109560,27
+mean_reversion,2024-01-15 11:15:00,0.0734,1.12,-0.0298,107340,22
